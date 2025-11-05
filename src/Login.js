@@ -15,7 +15,7 @@ const Login = () => {
             alert("Input all fields")
             return
         }
-        axios.post("http://localhost:8000/user/login", { email, password })
+        axios.post("https://chatapp-server-3kx8.onrender.com/user/login", { email, password })
             .then((res) => {
                 setError("")
                 console.log(res.data.message);

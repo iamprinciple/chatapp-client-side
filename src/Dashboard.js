@@ -23,7 +23,7 @@ const Dashboard = () => {
             navigate("/login");
             return;
         }
-        axios.get(`http://localhost:8000/user/verify/${id}`, {
+        axios.get(`https://chatapp-server-3kx8.onrender.com/user/verify/${id}`, {
             headers: {
                 "Authorization": `bearer ${token}`
             }

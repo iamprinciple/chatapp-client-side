@@ -13,7 +13,7 @@ const Signup = () => {
     const navigate = useNavigate()
     const registerUser = () => {
         console.log(username, email, password, confirmpass);
-        axios.post("http://localhost:8000/user/signup", { username, email, password, confirmpass })
+        axios.post("https://chatapp-server-3kx8.onrender.com/user/signup", { username, email, password, confirmpass })
             .then((res) => {
                 console.log(res);
                 alert("Signup Successfull")

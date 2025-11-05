@@ -4,7 +4,7 @@ import { useParams } from 'react-router-dom'
 import io from 'socket.io-client'
 import Navbar from './Navbar'
 
-const socket = io('http://localhost:8000')
+const socket = io('https://chatapp-server-3kx8.onrender.com')
 
 const Chat = () => {
   const { userId } = useParams()
@@ -21,8 +21,8 @@ const Chat = () => {
 
     setLoading(true);
 
-    const fetchUser = axios.get(`http://localhost:8000/user/chat/${userId}`);
-    const fetchMessages = axios.get(`http://localhost:8000/messages/messages/${currentUser}/${userId}`);
+    const fetchUser = axios.get(`https://chatapp-server-3kx8.onrender.com/user/chat/${userId}`);
+    const fetchMessages = axios.get(`https://chatapp-server-3kx8.onrender.com/messages/messages/${currentUser}/${userId}`);
 
     Promise.all([fetchUser, fetchMessages])
       .then(([userRes, msgRes]) => {
